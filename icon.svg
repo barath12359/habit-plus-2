@@ -1,0 +1,29 @@
+<svg width="512" height="512" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="hud-grid-icon" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M 12 0 L 0 0 0 12" fill="none" stroke="#00F0FF" stroke-opacity="0.12" stroke-width="0.7" />
+    </pattern>
+    <linearGradient id="arrow-grad-icon" x1="22" y1="96" x2="98" y2="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="55%" stop-color="#00F0FF" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <filter id="emerald-glow-icon" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2.5" flood-color="#10B981" flood-opacity="0.9" />
+    </filter>
+  </defs>
+  <rect x="3" y="3" width="114" height="114" rx="26" fill="#080C14" />
+  <rect x="3" y="3" width="114" height="114" rx="26" fill="url(#hud-grid-icon)" />
+  <rect x="3" y="3" width="114" height="114" rx="26" stroke="#00F0FF" stroke-opacity="0.4" stroke-width="1.5" />
+  <circle cx="60" cy="60" r="48" stroke="#00F0FF" stroke-opacity="0.42" stroke-width="1.75" stroke-dasharray="14 6" />
+  <circle cx="60" cy="60" r="39" stroke="#00F0FF" stroke-opacity="0.85" stroke-width="2" stroke-dasharray="24 8 5 8" />
+  <path d="M60 7 V14 M60 106 V113 M7 60 H14 M106 60 H113" stroke="#00F0FF" stroke-width="2" stroke-linecap="round" />
+  <path d="M34 36 H42 V84 H34 Z M78 36 H86 V84 H78 Z" fill="#E2E8F0" />
+  <g filter="url(#emerald-glow-icon)">
+    <rect x="38" y="56" width="44" height="8" rx="2" fill="#10B981" />
+    <rect x="56" y="40" width="8" height="40" rx="2" fill="#10B981" />
+  </g>
+  <path d="M22 94 L95 25" stroke="url(#arrow-grad-icon)" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M82 24 H96 V38" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="96" cy="24" r="2.5" fill="#F59E0B" />
+</svg>
